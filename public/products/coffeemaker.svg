@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#334155"/><stop offset="35%" stop-color="#cbd5e1"/><stop offset="70%" stop-color="#64748b"/><stop offset="100%" stop-color="#1e293b"/></linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#451a03"/><stop offset="100%" stop-color="#1c0a00"/></linearGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="140" cy="198" rx="68" ry="10" fill="url(#sh)"/>
+  <rect x="84" y="176" width="112" height="18" rx="5" fill="#0f172a"/>
+  <rect x="92" y="34" width="96" height="142" rx="10" fill="url(#steel)"/>
+  <rect x="98" y="38" width="84" height="32" rx="6" fill="#0f172a"/>
+  <circle cx="140" cy="54" r="9" fill="#0ea5e9"/>
+  <rect x="108" y="88" width="64" height="86" rx="8" fill="#1e293b"/>
+  <path d="M116 116 L164 116 L170 166 Q140 174 110 166 Z" fill="#e0f2fe" opacity="0.45"/>
+  <path d="M114 134 L166 134 L169 166 Q140 172 111 166 Z" fill="url(#coffee)"/>
+  <path d="M168 124 C188 124 188 158 168 158" fill="none" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+</svg>

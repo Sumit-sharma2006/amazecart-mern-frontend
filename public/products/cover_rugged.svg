@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.24"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="armor" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#334155"/><stop offset="50%" stop-color="#1e293b"/><stop offset="100%" stop-color="#090d16"/></linearGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="140" cy="202" rx="60" ry="9" fill="url(#sh)"/>
+  <rect x="90" y="18" width="100" height="180" rx="20" fill="url(#armor)" stroke="#0f172a" stroke-width="2"/>
+  <!-- Rugged Air Cushion Corners & Diagonal Carbon Ribbing -->
+  <path d="M98 76 L182 76 M98 158 L182 158" stroke="#475569" stroke-width="2"/>
+  <rect x="98" y="80" width="84" height="74" rx="8" fill="#0f172a"/>
+  <rect x="102" y="28" width="40" height="40" rx="9" fill="#020617" stroke="#f97316" stroke-width="1.5"/>
+  <path d="M108 92 L172 142 M122 86 L174 128 M104 108 L156 150" stroke="#1e293b" stroke-width="3"/>
+</svg>

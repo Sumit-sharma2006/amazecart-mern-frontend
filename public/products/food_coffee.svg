@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="goldLid" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#a16207"/><stop offset="40%" stop-color="#fef08a"/><stop offset="100%" stop-color="#854d0e"/></linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#270e02"/><stop offset="40%" stop-color="#78350f"/><stop offset="100%" stop-color="#1c0a00"/></linearGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="140" cy="198" rx="54" ry="9" fill="url(#sh)"/>
+  <rect x="98" y="24" width="84" height="24" rx="6" fill="url(#goldLid)"/>
+  <rect x="86" y="48" width="108" height="146" rx="18" fill="url(#jar)"/>
+  <rect x="94" y="84" width="92" height="72" rx="6" fill="#0f172a"/>
+  <text x="140" y="114" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="14" fill="#fde047">GOLD ROAST</text>
+  <text x="140" y="133" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="9.5" fill="#ffffff">ARABICA BLEND</text>
+</svg>

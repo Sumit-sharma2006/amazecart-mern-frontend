@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cov" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#020617"/><stop offset="50%" stop-color="#334155"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="144" cy="196" rx="74" ry="11" fill="url(#sh)"/>
+  <path d="M84 36 L192 26 L204 34 L204 186 L96 196 L84 186 Z" fill="#e2e8f0" stroke="#cbd5e1"/>
+  <rect x="76" y="34" width="114" height="156" rx="4" fill="url(#cov)"/>
+  <rect x="76" y="34" width="16" height="156" rx="2" fill="url(#spine)"/>
+  <rect x="104" y="54" width="72" height="52" rx="4" fill="#f8fafc"/>
+  <circle cx="140" cy="80" r="14" fill="none" stroke="#f59e0b" stroke-width="4"/>
+  <circle cx="140" cy="80" r="5" fill="#f59e0b"/>
+  <text x="140" y="130" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="13" fill="#ffffff">BESTSELLER</text>
+  <text x="140" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">INTERNATIONAL EDITION</text>
+  <rect x="116" y="162" width="48" height="3" rx="1.5" fill="#f59e0b"/>
+</svg>

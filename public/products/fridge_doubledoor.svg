@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.24"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="inox" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#94a3b8"/><stop offset="30%" stop-color="#e2e8f0"/><stop offset="70%" stop-color="#cbd5e1"/><stop offset="100%" stop-color="#64748b"/></linearGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="140" cy="204" rx="58" ry="8" fill="url(#sh)"/>
+  <rect x="94" y="16" width="92" height="184" rx="6" fill="url(#inox)" stroke="#475569" stroke-width="1.5"/>
+  <!-- Freezer Upper Door -->
+  <rect x="96" y="18" width="88" height="58" rx="4" fill="url(#inox)"/>
+  <!-- Lower Fridge Door -->
+  <rect x="96" y="79" width="88" height="118" rx="4" fill="url(#inox)"/>
+  <!-- Digital Display Panel -->
+  <rect x="150" y="34" width="22" height="30" rx="3" fill="#0f172a"/>
+  <text x="161" y="48" text-anchor="middle" font-family="monospace" font-size="8" fill="#38bdf8">-18</text>
+  <text x="161" y="58" text-anchor="middle" font-family="monospace" font-size="7" fill="#34d399">3°C</text>
+  <!-- Pocket Vertical Handle -->
+  <rect x="172" y="30" width="4" height="40" rx="2" fill="#475569"/>
+  <rect x="172" y="92" width="4" height="90" rx="2" fill="#475569"/>
+</svg>

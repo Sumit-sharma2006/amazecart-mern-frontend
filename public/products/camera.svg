@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.24"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="camLens" cx="38%" cy="38%" r="60%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6"/><stop offset="60%" stop-color="#0f172a"/><stop offset="100%" stop-color="#020617"/></radialGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="140" cy="186" rx="84" ry="12" fill="url(#sh)"/>
+  <path d="M98 44 L112 30 L168 30 L182 44 Z" fill="#1e293b"/>
+  <rect x="50" y="44" width="180" height="126" rx="14" fill="#0f172a"/>
+  <rect x="52" y="54" width="32" height="114" rx="10" fill="#1e293b"/>
+  <circle cx="148" cy="112" r="46" fill="#334155" stroke="#94a3b8" stroke-width="3"/>
+  <circle cx="148" cy="112" r="34" fill="url(#camLens)"/>
+  <circle cx="78" cy="54" r="6" fill="#cbd5e1"/>
+</svg>

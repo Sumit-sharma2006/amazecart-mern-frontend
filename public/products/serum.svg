@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.2"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="amberGlass" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#92400e"/><stop offset="30%" stop-color="#f59e0b"/><stop offset="65%" stop-color="#d97706"/><stop offset="100%" stop-color="#78350f"/></linearGradient>
+    <linearGradient id="goldCap" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#78350f"/><stop offset="35%" stop-color="#fde68a"/><stop offset="100%" stop-color="#92400e"/></linearGradient>
+    <linearGradient id="lbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f1f5f9"/></linearGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="140" cy="196" rx="48" ry="10" fill="url(#sh)"/>
+  <rect x="129" y="24" width="22" height="26" rx="9" fill="#1e293b"/>
+  <rect x="122" y="45" width="36" height="16" rx="4" fill="url(#goldCap)"/>
+  <rect x="112" y="61" width="56" height="14" rx="5" fill="#92400e"/>
+  <rect x="96" y="72" width="88" height="122" rx="18" fill="url(#amberGlass)"/>
+  <rect x="103" y="78" width="12" height="108" rx="6" fill="#ffffff" opacity="0.28"/>
+  <rect x="102" y="96" width="76" height="72" rx="6" fill="url(#lbl)" stroke="#e2e8f0"/>
+  <text x="140" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13" fill="#0f172a">VITAMIN C</text>
+  <text x="140" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="9.5" fill="#d97706">20% FACIAL SERUM</text>
+  <rect x="118" y="148" width="44" height="2.5" rx="1" fill="#0f172a" opacity="0.25"/>
+</svg>

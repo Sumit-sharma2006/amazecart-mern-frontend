@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bayBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="pScr" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="50%" stop-color="#0284c7"/><stop offset="100%" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="140" cy="202" rx="76" ry="9" fill="url(#sh)"/>
+  <rect x="62" y="22" width="74" height="174" rx="14" fill="#1e293b"/>
+  <rect x="66" y="26" width="66" height="166" rx="11" fill="url(#pScr)"/>
+  <circle cx="99" cy="33" r="2.3" fill="#020617"/>
+  <!-- Bay Blue Pixel Back with Iconic Horizontal Camera Visor Bar -->
+  <rect x="146" y="22" width="74" height="174" rx="14" fill="url(#bayBlue)" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="146" y="42" width="74" height="24" rx="6" fill="#e2e8f0" stroke="#94a3b8"/>
+  <rect x="155" y="46" width="38" height="16" rx="8" fill="#0f172a"/>
+  <circle cx="164" cy="54" r="5" fill="#1e293b" stroke="#64748b"/>
+  <circle cx="182" cy="54" r="5" fill="#1e293b" stroke="#64748b"/>
+  <circle cx="204" cy="54" r="3" fill="#fef3c7"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0f172a" stop-opacity="0.22"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#b45309"/><stop offset="100%" stop-color="#78350f"/></linearGradient>
+  </defs>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <ellipse cx="140" cy="196" rx="72" ry="10" fill="url(#sh)"/>
+  <rect x="66" y="34" width="148" height="154" rx="14" fill="url(#box)"/>
+  <rect x="78" y="46" width="124" height="130" rx="8" fill="#fffbeb"/>
+  <line x1="140" y1="46" x2="140" y2="176" stroke="#fde68a" stroke-width="3"/>
+  <line x1="78" y1="111" x2="202" y2="111" stroke="#fde68a" stroke-width="3"/>
+  <!-- 4 compartments: Almonds, Cashews, Pistachios, Raisins -->
+  <ellipse cx="106" cy="76" rx="14" ry="9" fill="#92400e"/><ellipse cx="116" cy="86" rx="12" ry="8" fill="#b45309"/>
+  <path d="M160 72 C174 66, 178 86, 162 90" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="105" cy="144" r="10" fill="#4ade80" stroke="#fde68a" stroke-width="3"/>
+  <circle cx="164" cy="140" r="8" fill="#4c1d95"/><circle cx="176" cy="148" r="8" fill="#3b0764"/>
+</svg>
