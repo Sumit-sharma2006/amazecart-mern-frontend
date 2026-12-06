@@ -131,23 +131,23 @@ export default function HomePage() {
 
   useEffect(() => {
     apiRequest("/products/categories")
-      .then((list) => setCategoriesMeta(list))
+      .then((list) => setCategoriesMeta(Array.isArray(list) ? list : []))
       .catch(() => {});
     apiRequest("/products?deals=true&sort=discount")
-      .then((list) => setTopDeals(list.slice(0, 10)))
+      .then((list) => setTopDeals(Array.isArray(list) ? list.slice(0, 10) : []))
       .catch(() => {});
     apiRequest("/products?sort=bestseller")
-      .then((list) => setBestSellers(list.slice(0, 8)))
+      .then((list) => setBestSellers(Array.isArray(list) ? list.slice(0, 8) : []))
       .catch(() => {});
     apiRequest("/products?minRating=4.6&sort=rating")
-      .then((list) => setRecommended(list.slice(0, 8)))
+      .then((list) => setRecommended(Array.isArray(list) ? list.slice(0, 8) : []))
       .catch(() => {});
   }, []);
 
   useEffect(() => {
     const q = category && category !== "All" ? `?category=${encodeURIComponent(category)}` : "";
     apiRequest(`/products/brands${q}`)
-      .then((list) => setBrandsMeta(list))
+      .then((list) => setBrandsMeta(Array.isArray(list) ? list : []))
       .catch(() => {});
   }, [category]);
 
@@ -167,10 +167,13 @@ export default function HomePage() {
 
     apiRequest(`/products?${params.toString()}`)
       .then((list) => {
-        setProducts(list);
+        setProducts(Array.isArray(list) ? list : []);
         setError("");
       })
-      .catch((err) => setError(err.message))
+      .catch((err) => {
+        setProducts([]);
+        setError(err.message);
+      })
       .finally(() => setLoading(false));
   }, [category, brand, searchQuery, priceRange, minRating, primeOnly, dealsOnly, sort]);
 

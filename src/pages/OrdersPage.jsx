@@ -15,7 +15,7 @@ export default function OrdersPage() {
     if (!token) return;
     setLoading(true);
     apiRequest("/orders", { token })
-      .then((list) => setOrders(list))
+      .then((list) => setOrders(Array.isArray(list) ? list : []))
       .catch(() => {})
       .finally(() => setLoading(false));
   }, [token]);

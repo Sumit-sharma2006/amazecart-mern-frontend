@@ -59,7 +59,13 @@ export default function Navbar() {
     }
     const timer = setTimeout(() => {
       apiRequest(`/products/suggestions?q=${encodeURIComponent(q)}`)
-        .then((res) => setSuggestions(res))
+        .then((res) =>
+          setSuggestions({
+            categories: Array.isArray(res?.categories) ? res.categories : [],
+            brands: Array.isArray(res?.brands) ? res.brands : [],
+            products: Array.isArray(res?.products) ? res.products : [],
+          })
+        )
         .catch(() => {});
     }, 140);
     return () => clearTimeout(timer);

@@ -64,7 +64,7 @@ export default function ProductDetailPage() {
         return apiRequest(`/products?category=${encodeURIComponent(data.category)}`);
       })
       .then((list) => {
-        setRelated(list.filter((p) => p._id !== id).slice(0, 4));
+        setRelated(Array.isArray(list) ? list.filter((p) => p._id !== id).slice(0, 4) : []);
       })
       .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
